@@ -1,5 +1,5 @@
 # 🛡️ SKYGUARD — Defend the Village
-
+![SKYGUARD](Skyguard_%20Defend.png)
 ### A single-file browser tower-defence game. No downloads. No installs. Just open and play.
 
 [![HTML5](https://img.shields.io/badge/HTML5-Canvas-orange.svg)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
